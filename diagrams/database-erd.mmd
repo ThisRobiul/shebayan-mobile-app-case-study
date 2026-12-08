@@ -1,0 +1,32 @@
+erDiagram
+    SYNC_OPERATION ||--o{ RESOURCE_REVISION : relates_to
+    SYNC_OPERATION ||--o{ DEVICE_SESSION : relates_to
+    SYNC_OPERATION ||--o{ SYNC_RECEIPT : relates_to
+    SYNC_OPERATION {
+        uuid id PK
+        string account_id
+        string resource_id
+        string device_id
+        string operation_key
+    }
+    RESOURCE_REVISION {
+        uuid id PK
+        string sync_operation_id
+        string resource_id
+        int base_version
+        int server_version
+    }
+    DEVICE_SESSION {
+        uuid id PK
+        string sync_operation_id
+        string account_id
+        string issued_at
+        string revoked_at
+    }
+    SYNC_RECEIPT {
+        uuid id PK
+        string sync_operation_id
+        string result_state
+        int result_version
+        string confirmed_at
+    }

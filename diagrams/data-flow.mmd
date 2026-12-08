@@ -1,0 +1,5 @@
+flowchart TD
+    S0["Save draft and pending operation"] --> S1
+    S1["Retry with stable ID after reconnect"] --> S2
+    S2["Apply or show conflict"] --> S3
+    S3["Confirm and retire local queue entry"]

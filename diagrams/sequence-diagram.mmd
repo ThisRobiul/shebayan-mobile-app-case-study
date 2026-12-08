@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor U as Mobile User
+    participant A as Sync API
+    participant S as Versioned resource store
+    U->>A: POST /v1/sync-operations
+    A->>S: Check scope, key and current state
+    alt First valid write
+        S-->>A: Commit and return QUEUED
+    else Same key and payload
+        S-->>A: Return recorded result
+    else Version or payload conflict
+        S-->>A: Reject update
+    end
+    A-->>U: Record, replay or conflict

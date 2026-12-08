@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> LocalDraft
+    LocalDraft --> Queued
+    Queued --> Sending
+    Sending --> Applied
+    Sending --> Conflict
+    Sending --> Queued

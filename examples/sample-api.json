@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/sync-operations",
+  "request": {
+    "resource": "R-42",
+    "base_version": 5,
+    "operation_id": "OP-18"
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "QUEUED",
+    "version": 1
+  },
+  "example": "synthetic"
+}

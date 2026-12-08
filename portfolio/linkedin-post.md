@@ -8,7 +8,7 @@ Mobile App Development Framework — Concept / Architecture Study.
 
 Make every sync outcome visible. The study explains how to offline writes reach one deterministic outcome even after restart and examines this trade-off: Use Flutter where one interface can serve both platforms. Prefer native modules or native apps where platform-specific accessibility, background policies or hardware integrations dominate.
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-mobile-app-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-mobile-app-case-study/)
 
 ## বাংলা
 
@@ -16,4 +16,4 @@ Make every sync outcome visible. The study explains how to offline writes reach 
 
 প্রজেক্টের অবস্থা: প্রস্তাবিত আর্কিটেকচার।
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-mobile-app-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-mobile-app-case-study/)

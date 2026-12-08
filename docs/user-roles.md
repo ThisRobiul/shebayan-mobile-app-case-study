@@ -4,7 +4,7 @@
 
 | Role label | Permitted work | Boundary |
 | --- | --- | --- |
-| Account | holder sees their own drafts | Assigned scope and permitted operation only |
+| Account holder | sees their own drafts | Assigned scope and permitted operation only |
 | Support | can view anonymized diagnostics with authorization | Assigned scope and permitted operation only |
 | Service | operators handle account policy | Assigned scope and permitted operation only |
 
